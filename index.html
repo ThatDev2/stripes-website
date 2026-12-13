@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090610">
+  <meta name="description" content="STRIPES — mods, downloads and gaming projects.">
+  <title>STRIPES // Downloads & Projects</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <section class="intro" id="intro" aria-label="Welcome">
+    <div class="intro-grid"></div>
+    <div class="intro-content">
+      <div class="eyebrow"><span class="pulse"></span> PERSONAL DOWNLOAD HUB</div>
+      <div class="intro-logo">STRIPES<span>.</span></div>
+      <p class="intro-sub">MODS / DOWNLOADS / PROJECTS</p>
+      <button class="enter-button" id="enterBtn"><span>CLICK TO ENTER</span><b>↗</b></button>
+      <div class="intro-foot">EST. 2026 <span>•</span> BUILT DIFFERENT</div>
+    </div>
+  </section>
+
+  <main class="site-shell" id="site" aria-hidden="true">
+    <nav class="topbar">
+      <a class="wordmark" href="#home">STRIPES<span>.</span></a>
+      <div class="nav-right"><span class="status-dot"></span><span>ALL SYSTEMS ONLINE</span><button id="soundToggle" class="sound-toggle" aria-label="Toggle music">♫ <span id="soundLabel">SOUND OFF</span></button></div>
+    </nav>
+
+    <header class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> WELCOME TO MY CORNER OF THE INTERNET</div>
+        <h1>DOWNLOAD.<br><span>INSTALL.</span><br>DOMINATE.</h1>
+        <p class="hero-text">Mods, tools, files and gaming projects — all in one place. Explore the collection and grab what you need.</p>
+        <a class="primary-link" href="#downloads">EXPLORE DOWNLOADS <span>↓</span></a>
+      </div>
+      <div class="profile-card">
+        <div class="profile-orbit orbit-a"></div><div class="profile-orbit orbit-b"></div>
+        <div class="avatar-wrap"><img src="assets/avatar.svg" alt="STRIPES profile avatar" class="avatar"></div>
+        <div class="profile-name">STRIPES<span class="verified">✦</span></div>
+        <div class="profile-role">CREATOR / GAMING ENTHUSIAST</div>
+        <div class="profile-line"></div>
+        <div class="profile-stats"><div><strong>01</strong><small>CREATOR</small></div><div><strong>∞</strong><small>POSSIBILITIES</small></div></div>
+        <div class="profile-tag">✧ STAY CURIOUS. KEEP CREATING.</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </header>
+
+    <section class="section" id="downloads">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>FILE <span>VAULT</span></h2></div>
+        <div class="count-label"><span id="resultCount">04</span> ITEMS FOUND</div>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search mods, tools, projects..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">ALL</button>
+          <button class="filter" data-filter="mods">MODS</button>
+          <button class="filter" data-filter="tools">TOOLS</button>
+          <button class="filter" data-filter="projects">PROJECTS</button>
+        </div>
+      </div>
+      <div class="download-grid" id="downloadGrid">
+        <article class="download-card" data-category="mods" data-search="sample mod modpack game customization">
+          <div class="card-top"><span class="file-icon">⬡</span><span class="category">MOD</span><span class="card-number">001</span></div>
+          <h3>Sample Mod Pack</h3><p>A placeholder entry for your first game mod. Replace this with your own details.</p>
+          <div class="card-bottom"><span>ZIP / ADD SIZE</span><a href="#" class="download-link placeholder-link">ADD LINK <b>↗</b></a></div>
+        </article>
+        <article class="download-card" data-category="tools" data-search="sample utility tool helper application">
+          <div class="card-top"><span class="file-icon">⌘</span><span class="category">TOOL</span><span class="card-number">002</span></div>
+          <h3>Useful Utility</h3><p>A spot for launchers, helpers, utilities or other useful downloads.</p>
+          <div class="card-bottom"><span>APP / ADD SIZE</span><a href="#" class="download-link placeholder-link">ADD LINK <b>↗</b></a></div>
+        </article>
+        <article class="download-card" data-category="projects" data-search="project showcase gaming build demo">
+          <div class="card-top"><span class="file-icon">◈</span><span class="category">PROJECT</span><span class="card-number">003</span></div>
+          <h3>Project Showcase</h3><p>Show off a game build, experiment, creative project or work in progress.</p>
+          <div class="card-bottom"><span>PROJECT / INFO</span><a href="#" class="download-link placeholder-link">ADD LINK <b>↗</b></a></div>
+        </article>
+        <article class="download-card" data-category="mods" data-search="custom skins textures visual pack">
+          <div class="card-top"><span class="file-icon">✧</span><span class="category">MOD</span><span class="card-number">004</span></div>
+          <h3>Custom Visual Pack</h3><p>A placeholder for skins, textures, presets and visual upgrades.</p>
+          <div class="card-bottom"><span>PACK / ADD SIZE</span><a href="#" class="download-link placeholder-link">ADD LINK <b>↗</b></a></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>NO FILES MATCH THAT SEARCH.</div>
+      <p class="edit-hint">DEMO ENTRIES — EDIT THE CARDS IN <code>index.html</code> TO ADD YOUR REAL DOWNLOADS.</p>
+    </section>
+
+    <section class="bottom-panel">
+      <div><div class="eyebrow">HAVE A QUESTION?</div><h2>LET'S <span>CONNECT.</span></h2><p>Drop your community, socials or contact links here.</p></div>
+      <a class="outline-link" href="https://discord.com/" target="_blank" rel="noreferrer">YOUR DISCORD <span>↗</span></a>
+    </section>
+    <footer><a class="wordmark" href="#home">STRIPES<span>.</span></a><span>© 2026 STRIPES — MADE FOR THE COMMUNITY.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  </main>
+
+  <audio id="bgMusic" src="assets/music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
